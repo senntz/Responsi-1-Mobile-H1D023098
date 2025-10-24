@@ -1,0 +1,18 @@
+RESPONSI 1 PRAKTIKUM MOBILE
+
+Nama : Muhammad Fikri Firmansyah
+NIM : H1D023098
+Shift Baru : D
+Shift Asal : D
+
+Video Demo Aplikasi
+![Video Aplikasi](app/docs/videos/screen_recording.gif)
+
+Atau bisa akses Drive berikut
+
+Alur data
+Pada CoachActivity dan TeamActivity terdapat fungsi untuk meminta data melalui TeamViewModel yaitu fungsi loadTeam().
+Saat fungsi ini dijalankan akan mengambil 2 parameter yaitu id team dan API key yang dikirimkan ke TeamViewModel untuk mendapatkan data dari API.
+Respon akan ditampung/disimpan pada LiveData yang jika terjadi perubahan pada nilainya maka tampilan akan diperbarui otomatis.
+Pada CoachActivity, data pelatih seperti nama, tanggal lahir, dan kewarganegaraan ditampilkan, sedangkan pada TeamActivity, daftar pemain ditampilkan dalam RecyclerView menggunakan TeamAdapter.
+Jika terjadi kesalahan saat memuat data, pesan error akan muncul di layar atau melalui notifikasi Toast.
